@@ -1,3 +1,4 @@
+// Deprecated: This module is no longer maintained and has no replacement.
 module github.com/dusted-go/utils
 
 go 1.19
